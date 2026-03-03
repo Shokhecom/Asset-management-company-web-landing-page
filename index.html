@@ -1,76 +1,69 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Asset Management</title>
-  <link rel="stylesheet" type="text/css" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumen Art Gallery</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Asset Management</h1>
-    <nav>
-      <ul>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#pricing">Pricing</a></li>
-        <li><a href="#contact">Assets</a></li>
-        <li><a href="#contact">Portfolio</a></li>
-        <li><a href="#contact">About Us</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+  <header class="hero">
+    <p class="eyebrow">Contemporary Collection</p>
+    <h1>Lumen Art Gallery</h1>
+    <p class="hero-text">A curated landing page featuring 10 artworks inspired by color, light, and texture.</p>
+    <a class="cta" href="#gallery">Explore Gallery</a>
   </header>
 
-  <section id="hero">
-    <div class="hero-content">
-      <h2>Track and Manage Your Assets</h2>
-      <p>Efficiently manage your assets with our intuitive web app. Keep track of asset names, values, and more.</p>
-      <a href="#features" class="cta-btn">Learn More</a>
-    </div>
-  </section>
-
-  <section id="features">
-    <div class="container">
-      <h2>Key Features</h2>
-      <ul>
-        <li>Easy asset input and management</li>
-        <li>Quickly view and edit asset details</li>
-        <li>Efficiently organize and categorize assets</li>
-        <li>Track asset values over time</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="pricing">
-    <div class="container">
-      <h2>Pricing</h2>
-      <p>Contact us for pricing details and custom plans tailored to your needs.</p>
-      <a href="#contact" class="cta-btn">Contact Us</a>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="container">
-      <h2>Contact Us</h2>
-      <form>
-        <label for="name">Name:</label>
-<input type="text" id="name" class="custom-input" required>
-
-<label for="email">Email:</label>
-<input type="email" id="email" class="custom-input" required>
-
-<label for="message">Message:</label>
-<textarea id="message" class="custom-input" required></textarea>
-
-<button type="submit">Send Message</button>
-
-    </div>
-  </section>
+  <main>
+    <section id="gallery" class="gallery-section" aria-label="Photo gallery">
+      <h2>Featured Artworks</h2>
+      <div class="gallery-grid">
+        <figure class="card">
+          <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?auto=format&fit=crop&w=800&q=80" alt="Abstract painting with flowing blue and orange strokes">
+          <figcaption>Azure Flow</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01988f6?auto=format&fit=crop&w=800&q=80" alt="Framed modern art in a white gallery room">
+          <figcaption>Silent Room</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=800&q=80" alt="Colorful geometric mural with layered paint textures">
+          <figcaption>Geometry in Bloom</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="https://images.unsplash.com/photo-1578926288207-a90a5366759d?auto=format&fit=crop&w=800&q=80" alt="Detailed canvas painting with red and gold tones">
+          <figcaption>Gilded Echo</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="https://images.unsplash.com/photo-1473447198193-c7c9a2063aab?auto=format&fit=crop&w=800&q=80" alt="Minimalist sculpture displayed under spot lighting">
+          <figcaption>Stone Whisper</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=800&q=80" alt="Close-up abstract art with pastel and charcoal details">
+          <figcaption>Soft Contrast</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="https://images.unsplash.com/photo-1579965342575-16428a7c8881?auto=format&fit=crop&w=800&q=80" alt="Creative mixed media artwork with vibrant splashes">
+          <figcaption>Chromatic Pulse</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="https://images.unsplash.com/photo-1501472312651-726afe119ff1?auto=format&fit=crop&w=800&q=80" alt="Gallery wall with black and white portrait art">
+          <figcaption>Faces of Light</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="Expressive painting featuring layered brushwork">
+          <figcaption>Layered Rhythm</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=800&q=80" alt="Modern gallery interior with artwork and natural light">
+          <figcaption>Morning Exhibition</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <div class="container">
-      <p>&copy; 2023 Asset Management. All rights reserved.</p>
-    </div>
+    <p>© 2026 Lumen Art Gallery</p>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
