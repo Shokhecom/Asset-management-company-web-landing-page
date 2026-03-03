@@ -1,254 +1,96 @@
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 0;
+:root {
+  --bg: #f6f4ef;
+  --text: #1f1f1f;
+  --accent: #5d3fd3;
+  --card-bg: #ffffff;
 }
 
-header {
-  background-color: #333;
-  color: #fff;
-  padding: 20px;
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #f8f6f1 0%, #efedf8 100%);
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 1.5rem 2.5rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0;
 }
 
 h1 {
-  margin: 0;
+  margin: 0.75rem 0;
+  font-size: clamp(2rem, 4vw, 3.2rem);
 }
 
-nav ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-}
-
-nav ul li {
-  display: inline;
-  margin-right: 10px;
-}
-
-nav ul li a {
-  color: #fff;
-  text-decoration: none;
-}
-
-section {
-  padding: 60px 0;
-  height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-#hero {
-  background-color: #f1f1f1;
-}
-
-.hero-content {
-  max-width: 600px;
-}
-
-h2 {
-  color: #333;
-  font-size: 36px;
-  margin-bottom: 20px;
-}
-
-p {
-  font-size: 18px;
-  color: #666;
-  margin-bottom: 30px;
-}
-
-.cta-btn {
-  display: inline-block;
-  background-color: #4CAF50;
-  color: #fff;
-  padding: 10px 20px;
-  text-decoration: none;
-  border-radius: 5px;
-}
-
-.cta-btn:hover {
-  background-color: #45a049;
-}
-
-#features {
-  background-color: #f9f9f9;
-}
-
-#pricing {
-  background-color: #e5f0e8;
-}
-
-#contact {
-  background-color: #f1f1f1;
-}
-
-.container {
-  max-width: 800px;
+.hero-text {
   margin: 0 auto;
+  max-width: 640px;
+  font-size: 1.05rem;
+}
+
+.cta {
+  display: inline-block;
+  margin-top: 1.2rem;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.gallery-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.gallery-section h2 {
   text-align: center;
+  margin-bottom: 1.2rem;
 }
 
-ul {
-  list-style-type: disc;
-  text-align: left;
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
 }
 
-form label {
-  display: block;
-  margin-top: 10px;
+.card {
+  margin: 0;
+  background: var(--card-bg);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(20, 20, 20, 0.08);
 }
 
-form input,
-form textarea {
+.card img {
   width: 100%;
-  padding: 5px;
-  margin-top: 5px;
-  border: none;
-  border-radius: 5px;
+  height: 220px;
+  object-fit: cover;
+  display: block;
 }
 
-form button {
-  background-color: #4CAF50;
-  color: white;
-  border: none;
-  padding: 10px;
-  cursor: pointer;
-  border-radius: 5px;
+figcaption {
+  padding: 0.75rem;
+  font-weight: 600;
+  text-align: center;
 }
 
 footer {
-  background-color: #333;
-  color: #fff;
-  padding: 20px;
   text-align: center;
-}
-
-/* Additional Styles */
-
-#hero h2 {
-  font-size: 36px;
-  color: #333;
-  margin-bottom: 20px;
-}
-
-#hero p {
-  font-size: 18px;
-  color: #666;
-  margin-bottom: 30px;
-}
-
-.cta-btn {
-  display: inline-block;
-  background-color: #4CAF50;
-  color: #fff;
-  padding: 10px 20px;
-  text-decoration: none;
-  border-radius: 5px;
-}
-
-.cta-btn:hover {
-  background-color: #45a049;
-}
-
-#features {
-  background-color: #f9f9f9;
-}
-
-#features h2 {
-  font-size: 24px;
-  color: #333;
-  margin-bottom: 40px;
-}
-
-#features ul {
-  text-align: left;
-  margin-bottom: 40px;
-}
-
-#features ul li {
-  font-size: 16px;
-  color: #666;
-  margin-bottom: 10px;
-}
-
-#pricing {
-  background-color: #e5f0e8;
-  padding: 80px 0;
-}
-
-#pricing h2 {
-  font-size: 24px;
-  color: #333;
-  margin-bottom: 40px;
-}
-
-#pricing p {
-  font-size: 18px;
-  color: #666;
-  margin-bottom: 30px;
-}
-
-#contact {
-  background-color: #f1f1f1;
-  padding: 80px 0;
-}
-
-#contact h2 {
-  font-size: 24px;
-  color: #333;
-  margin-bottom: 40px;
-}
-
-#contact form {
-  max-width: 600px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-#contact label {
-  font-size: 18px;
-  color: #333;
-  margin-bottom: 10px;
-}
-
-#contact textarea {
-  height: 150px;
-}
-
-footer p {
-  font-size: 14px;
-  color: #ccc;
-  margin: 0;
-}
-input[type="text"],
-input[type="email"],
-textarea {
-  border: 2px solid #ccc;
-  border-radius: 5px;
-  padding: 10px;
-  font-size: 16px;
-  transition: border-color 0.3s ease;
-}
-
-input[type="text"]:focus,
-input[type="email"]:focus,
-textarea:focus {
-  border-color: #4CAF50;
-  outline: none;
-}
-
-input[type="submit"],
-button {
-  background-color: #4CAF50;
-  color: white;
-  border: none;
-  padding: 10px 20px;
-  cursor: pointer;
-  border-radius: 5px;
-}
-
-input[type="submit"]:hover,
-button:hover {
-  background-color: #45a049;
+  padding: 2rem 1rem 2.5rem;
+  color: #555;
 }
